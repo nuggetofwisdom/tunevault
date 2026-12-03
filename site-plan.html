@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TuneVault | Web App Plan</title>
+  <meta name="description" content="Web app plan for TuneVault, a web music player for a team's self-hosted music library. WDD 131 final project.">
+  <meta name="author" content="Jacob Mumford">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="images/tunevault-icon.svg">
+  <link rel="stylesheet" href="styles/site-plan.css">
+</head>
+<body>
+  <header class="plan-header">
+    <div class="header-inner">
+      <img class="header-mark" src="images/tunevault-icon.svg" alt="" width="48" height="48">
+      <p class="eyebrow">WDD 131 final project · Web app plan</p>
+      <h1>TuneVault</h1>
+      <p class="byline">Planned by Jacob Mumford</p>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Plan sections">
+    <a href="#purpose">Purpose</a>
+    <a href="#logo">Logo</a>
+    <a href="#colors">Colors</a>
+    <a href="#fonts">Fonts</a>
+    <a href="#dynamic">Dynamic elements</a>
+    <a href="#pseudocode">Pseudocode</a>
+    <a href="#content">Content</a>
+    <a href="#wireframes">Wireframes</a>
+  </nav>
+
+  <main>
+    <!-- ============================== PURPOSE & AUDIENCE -->
+    <section id="purpose">
+      <h2>Purpose and Audience</h2>
+      <p><strong>Purpose:</strong> TuneVault is the web player for my team's self-hosted music server. Spotify playlists are synced to our own server, and TuneVault lets us browse those playlists, search them, play songs in the browser, and request new playlists, all from one simple site.</p>
+      <p><strong>Audience:</strong> The site is for the small group of students on my project team, who use it on laptops and phones. They want to press play fast, so the design keeps the playlists and the player front and center.</p>
+
+      <h3>Pages</h3>
+      <table class="pages">
+        <thead>
+          <tr><th scope="col">Page</th><th scope="col">File</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Home</td><td><code>index.html</code></td><td>Search, team playlist cards, recently played, request-a-playlist form</td></tr>
+          <tr><td>Playlist (child page)</td><td><code>playlist.html?id=…</code></td><td>One playlist's details and track list, with Play, Shuffle and Favorite buttons</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Folder structure</h3>
+<pre class="tree">wdd131/
+└── tunevault/
+    ├── site-plan.html
+    ├── index.html
+    ├── playlist.html
+    ├── styles/
+    │   ├── site-plan.css
+    │   └── tunevault.css
+    ├── scripts/
+    │   ├── library.js     (playlist data: array of objects)
+    │   ├── player.js      (audio player shared by both pages)
+    │   ├── home.js
+    │   └── playlist.js
+    ├── audio/             (Creative Commons demo tracks)
+    └── images/            (logo, playlist covers, wireframes)</pre>
+      <p class="note">The site will use a demo library of Creative Commons songs so it works on GitHub Pages for anyone grading it. Connecting it to our real server is a stretch goal (see Dynamic Elements, item 10).</p>
+    </section>
+
+    <!-- ============================== LOGO -->
+    <section id="logo">
+      <h2>Logo</h2>
+      <figure class="logo-figure">
+        <img src="images/tunevault-logo.svg" alt="TuneVault logo: a brass vault dial with a play button in the center, next to the TuneVault wordmark" width="440" height="128">
+        <div class="logo-variants">
+          <img src="images/tunevault-icon.svg" alt="TuneVault mark on its own" width="64" height="64">
+        </div>
+        <figcaption>The mark is a vault dial with a play button in the middle: music kept safe at home and ready to play. The mark on its own is the favicon and sits in the site header.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============================== COLORS -->
+    <section id="colors">
+      <h2>Color Scheme</h2>
+      <p class="lede">TuneVault uses a dark theme, like most music players. It is easy on the eyes at night and lets album covers carry the color. Brass is the one accent: the Play button, the song that is playing, and the sync light, a small dot that shows when a playlist was last synced, like the status light on the server. Signal blue is only for links, the progress bar and the keyboard focus ring.</p>
+      <ul class="swatches">
+        <li class="swatch midnight"><span class="chip"></span><strong>Midnight</strong><span class="hex">#0F1420</span><small>Page background</small></li>
+        <li class="swatch graphite"><span class="chip"></span><strong>Graphite</strong><span class="hex">#1E2636</span><small>Cards, header, player bar</small></li>
+        <li class="swatch brass"><span class="chip"></span><strong>Brass</strong><span class="hex">#F2A93B</span><small>Buttons, active song, logo</small></li>
+        <li class="swatch signal"><span class="chip"></span><strong>Signal</strong><span class="hex">#5CC8D6</span><small>Links, progress bar, focus</small></li>
+        <li class="swatch paper"><span class="chip"></span><strong>Paper</strong><span class="hex">#F3F1EC</span><small>Main text</small></li>
+        <li class="swatch muted"><span class="chip"></span><strong>Muted</strong><span class="hex">#9AA3B2</span><small>Artist names, labels</small></li>
+      </ul>
+      <div class="player-demo" aria-label="Example of the TuneVault player in the color scheme, with demo data">
+        <div class="pd-top">
+          <div class="pd-cover" role="img" aria-label="Album cover: a sunset over a lake"></div>
+          <div>
+            <p class="pd-kicker">Playlist</p>
+            <p class="pd-title">Road Trip Mix</p>
+            <p class="pd-meta">Synced by Jacob · 24 songs · 1 hr 22 min</p>
+            <span class="sync-light">Synced 3:04 AM today</span>
+            <div class="pd-actions">
+              <span class="pd-btn primary"><svg class="icon filled" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>Play</span>
+              <span class="pd-btn secondary"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.972a4 4 0 0 1 3.6 2.2"/><path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45"/></svg>Shuffle</span>
+            </div>
+          </div>
+        </div>
+        <ol class="pd-tracks">
+          <li><span class="num">1</span><span><span class="song">Low Tide</span> <span class="artist">· Ember Hollow</span></span><span class="time">3:12</span></li>
+          <li class="active"><span class="num">2</span><span><span class="song">Mile Marker 9</span> <span class="artist">· The Overpass</span></span><span class="time">3:31</span></li>
+          <li><span class="num">3</span><span><span class="song">Snake River Light</span> <span class="artist">· Juniper Kay</span></span><span class="time">4:05</span></li>
+        </ol>
+        <div class="pd-bar"><span>1:24</span><div class="pd-progress"><span></span></div><span>3:31</span></div>
+      </div>
+      <p class="demo-caption">The colors in use, with demo songs and artists</p>
+    </section>
+
+    <!-- ============================== FONTS -->
+    <section id="fonts">
+      <h2>Fonts</h2>
+      <div class="font-grid">
+        <div class="font-card">
+          <p class="font-name">Space Grotesk (Google Fonts)</p>
+          <p class="sample-heading">Your team's playlists, stored at home</p>
+          <p>Headings, playlist titles and the logo wordmark. Weight 500. Fallback: <code>sans-serif</code>.</p>
+        </div>
+        <div class="font-card">
+          <p class="font-name">Inter (Google Fonts)</p>
+          <p class="sample-body">Paste a public Spotify playlist link. New songs are added every night.</p>
+          <p>Body text, buttons, forms and the track list. Weights 400 and 500. Fallback: <code>sans-serif</code>.</p>
+        </div>
+      </div>
+      <p class="note">Icons come from the free Lucide line icon set, at 16px with a 1.5px stroke, in the same color as the text next to them. The site uses no emoji.</p>
+    </section>
+
+    <!-- ============================== DYNAMIC ELEMENTS -->
+    <section id="dynamic">
+      <h2>Description of the Dynamic Elements</h2>
+      <p class="lede">JavaScript will build most of the page content from data and respond to what the user clicks and types.</p>
+      <ol class="dynamic-list">
+        <li><strong>Playlist cards built from data.</strong> The library is an array of playlist objects (id, name, owner, cover, tracks). JavaScript loops through it and builds each card with a template literal, then adds the cards to the page. Cover images use <code>loading="lazy"</code>.</li>
+        <li><strong>Live search.</strong> An <code>input</code> event listener on the search box uses <code>filter()</code> and <code>includes()</code> to show only matching playlists and songs as the user types. If nothing matches, a "No results" message appears.</li>
+        <li><strong>Audio player.</strong> One JavaScript <code>Audio</code> object plays the songs. Event listeners control play/pause, next, previous, volume and seeking. The <code>timeupdate</code> event moves the progress bar and updates the time. When a song ends, the next one starts.</li>
+        <li><strong>Shuffle and queue.</strong> Play and Shuffle buttons build a queue array. Shuffle makes a copy of the track array and mixes it into a random order.</li>
+        <li><strong>Highlight the current song.</strong> The row of the song that is playing gets an <code>active</code> class (with <code>classList</code>) so it shows in brass. The same brass dot is the sync light next to each playlist's last sync time.</li>
+        <li><strong>localStorage.</strong> The site remembers the last 5 songs played (Recently played), favorite songs and playlists, the volume level, and the playlist requests. These stay after the browser is closed.</li>
+        <li><strong>Request form with validation.</strong> On submit, JavaScript checks that every field is filled in and that the link starts with <code>https://open.spotify.com/playlist/</code>. It shows an error or a success message, saves the request, and adds a row to the Pending requests table.</li>
+        <li><strong>Child page from the URL.</strong> <code>playlist.html</code> reads the <code>id</code> from the URL with <code>URLSearchParams</code>, uses <code>find()</code> to get that playlist, and fills in the title, song count and total time (added up with <code>reduce()</code>). If the id is not found, it shows a friendly message.</li>
+        <li><strong>Responsive menu and footer.</strong> A hamburger button toggles the navigation on small screens and updates <code>aria-expanded</code>. The footer shows the current year and <code>document.lastModified</code>.</li>
+        <li><strong>Stretch goal: connect to the real server.</strong> If there is time, a "Server mode" will load playlists from our team's music server with <code>fetch()</code> instead of the demo data. This only works for team members connected to our private network, so the demo data stays as the default.</li>
+      </ol>
+    </section>
+
+    <!-- ============================== PSEUDOCODE -->
+    <section id="pseudocode">
+      <h2>Pseudocode – Computational Thinking</h2>
+
+      <h3>Shared on both pages (player.js)</h3>
+<pre class="pseudo">SET audio TO a new Audio object
+SET queue TO an empty array
+SET currentIndex TO 0
+SET audio volume TO saved volume from localStorage, OR 0.8 if none is saved
+
+FUNCTION playQueue(tracks, startIndex)
+    SET queue TO tracks
+    SET currentIndex TO startIndex
+    CALL loadTrack(queue[currentIndex])
+
+FUNCTION loadTrack(track)
+    SET audio source TO track.file
+    PLAY audio
+    UPDATE player bar title, artist and cover with track info
+    ADD track to the front of "recent" in localStorage (keep only 5)
+    HIGHLIGHT the row for this track if it is on the page
+
+WHEN play/pause button is clicked
+    IF audio is paused THEN play audio and show the pause icon
+    ELSE pause audio and show the play icon
+
+WHEN next button is clicked OR the song ends
+    IF currentIndex is less than the last index THEN add 1 to currentIndex
+    ELSE set currentIndex TO 0
+    CALL loadTrack(queue[currentIndex])
+
+WHEN previous button is clicked
+    IF the song has played more than 3 seconds THEN restart the song
+    ELSE subtract 1 from currentIndex (stop at 0) and CALL loadTrack
+
+WHEN audio time updates
+    SET progress bar width TO (currentTime / duration) * 100 percent
+    SHOW currentTime and duration as m:ss
+
+WHEN the progress bar is clicked
+    SET audio currentTime TO click position / bar width * duration
+
+WHEN the volume slider changes
+    SET audio volume and SAVE it in localStorage
+
+FUNCTION shuffle(tracks)
+    MAKE a copy of tracks
+    FOR each position from the last to the first
+        PICK a random position at or before it and SWAP the two songs
+    RETURN the copy</pre>
+
+      <h3>Home page (home.js)</h3>
+<pre class="pseudo">WHEN the page loads
+    CALL renderPlaylists(library)
+    CALL renderRecent()
+    CALL renderRequests()
+    FILL the "Your name" dropdown from the team member array
+
+FUNCTION renderPlaylists(list)
+    CLEAR the playlist grid
+    IF list is empty THEN show "No playlists match [search term]" and stop
+    FOR each playlist in list
+        BUILD a card with a template literal: cover, name, song count, owner, play button
+        LINK the card to playlist.html?id= playlist.id
+        ADD the card to the grid
+    WHEN a card's play button is clicked
+        CALL playQueue(playlist.tracks, 0) (do not open the playlist page)
+
+WHEN the user types in the search box
+    SET term TO the search text in lowercase
+    FILTER the library for playlists whose name, or any song title or artist, includes term
+    CALL renderPlaylists(filtered list)
+
+FUNCTION renderRecent()
+    GET "recent" from localStorage (or an empty array)
+    IF it is empty THEN show "Nothing yet. Play a song and it will show up here."
+    ELSE build a list item for each song
+
+WHEN the request form is submitted
+    PREVENT the page from reloading
+    IF any field is empty THEN show "Fill in every field" and stop
+    IF the link does not start with "https://open.spotify.com/playlist/"
+        SHOW the link error message and stop
+    CREATE a request object (name, playlist name, link, today's date, status "Queued")
+    ADD it to "requests" in localStorage
+    CALL renderRequests()
+    SHOW the success message and RESET the form
+
+WHEN the menu button is clicked
+    TOGGLE the "open" class on the navigation
+    SET aria-expanded TO true or false</pre>
+
+      <h3>Playlist page (playlist.js)</h3>
+<pre class="pseudo">WHEN the page loads
+    GET the id from the URL with URLSearchParams
+    FIND the playlist in the library whose id matches
+    IF no playlist is found
+        SHOW "We couldn't find that playlist" with a link back home and stop
+    SET the page title TO playlist name + " | TuneVault"
+    FILL in the cover, name, owner and song count
+    ADD UP all track durations with reduce() and SHOW it as "1 hr 22 min"
+    FOR each track (with its index)
+        BUILD a table row: number, title, artist, album, time, heart button
+        IF the track is in favorites THEN fill in the heart
+
+WHEN the Play button is clicked       → CALL playQueue(playlist.tracks, 0)
+WHEN the Shuffle button is clicked    → CALL playQueue(shuffle(playlist.tracks), 0)
+WHEN a track row is clicked           → CALL playQueue(playlist.tracks, row index)
+WHEN a heart button is clicked
+    ADD the song to favorites in localStorage, OR remove it if it is already there
+    UPDATE the heart icon</pre>
+    </section>
+
+    <!-- ============================== CONTENT -->
+    <section id="content">
+      <h2>Content</h2>
+      <p class="lede">The text below will appear on the site. Text in [brackets] is filled in by JavaScript.</p>
+
+      <h3>Every page</h3>
+      <dl class="copy">
+        <dt>Navigation</dt><dd>Home · Playlists · Request a playlist</dd>
+        <dt>Player bar (nothing playing)</dt><dd>Nothing playing</dd>
+        <dt>Footer</dt><dd>© [year] TuneVault · Built by Jacob Mumford for WDD 131<br>Last modified: [date]<br>Demo songs are Creative Commons tracks. Credits are listed on each song.</dd>
+      </dl>
+
+      <h3>Home page (index.html)</h3>
+      <dl class="copy">
+        <dt>Hero heading</dt><dd>Your team's playlists, stored at home</dd>
+        <dt>Hero text</dt><dd>TuneVault plays the playlists our team has saved to our own server. Search for a song, pick a playlist, and press play.</dd>
+        <dt>Search placeholder</dt><dd>Search songs and artists</dd>
+        <dt>No results</dt><dd>No playlists match "[search term]"</dd>
+        <dt>Section: Team playlists</dt><dd>Synced from Spotify and stored on the TuneVault server. Choose one to see every song.</dd>
+        <dt>Playlist card</dt><dd>[Playlist name] · [24] songs · by [owner]</dd>
+        <dt>Section: Recently played</dt><dd>Picks up where you left off on this device.</dd>
+        <dt>Recently played (empty)</dt><dd>Nothing yet. Play a song and it will show up here.</dd>
+        <dt>Section: Request a playlist</dt><dd>Paste a link to a public Spotify playlist. The server checks for new requests every night and adds the songs to the library.</dd>
+        <dt>Form labels</dt><dd>Your name · Playlist name · Spotify playlist link · Send request</dd>
+        <dt>Form errors</dt><dd>Fill in every field<br>That doesn't look like a Spotify playlist link. It should start with https://open.spotify.com/playlist/</dd>
+        <dt>Form success</dt><dd>"[Playlist name]" is queued for tonight's sync</dd>
+        <dt>Pending requests table</dt><dd>Playlist · Requested by · Date · Status ("Queued")</dd>
+      </dl>
+
+      <h3>Playlist page (playlist.html)</h3>
+      <dl class="copy">
+        <dt>Back link</dt><dd>← All playlists</dd>
+        <dt>Playlist header</dt><dd>Playlist<br>[Playlist name]<br>Synced by [owner] · [24] songs · [1 hr 22 min]<br>Sync light + "Synced [time and date]"</dd>
+        <dt>Buttons</dt><dd>Play · Shuffle · Favorite (each with a Lucide icon)</dd>
+        <dt>Track table headings</dt><dd># · Title · Artist · Album · Time</dd>
+        <dt>Note under the table</dt><dd>Want to change this playlist? Edit it on Spotify. Changes show up here after the next nightly sync.</dd>
+        <dt>Playlist not found</dt><dd>We couldn't find that playlist. It may still be syncing, so check back after tonight's sync. ← Back to all playlists</dd>
+      </dl>
+    </section>
+
+    <!-- ============================== WIREFRAMES -->
+    <section id="wireframes">
+      <h2>Wireframes</h2>
+      <p>Each wireframe shows the desktop layout on the left and the mobile layout on the right. Notes in brown point out the parts JavaScript builds or changes.</p>
+      <figure class="wireframe">
+        <a href="images/wireframe-home.svg"><img src="images/wireframe-home.svg" alt="Home page wireframe: header with logo and navigation, hero with search bar, a four-column grid of playlist cards, recently played list, request a playlist form with pending requests table, footer, and a player bar fixed to the bottom. Mobile view stacks these sections with a two-column card grid and a hamburger menu." width="1720" height="1400" loading="lazy"></a>
+        <figcaption>Home page, index.html · select the image to open it full size</figcaption>
+      </figure>
+      <figure class="wireframe">
+        <a href="images/wireframe-playlist.svg"><img src="images/wireframe-playlist.svg" alt="Playlist page wireframe: back link, playlist header with cover, title, details and Play, Shuffle and Favorite buttons, a track table with the current song highlighted, footer, and the fixed player bar. Mobile view shows the cover centered and the table as a stacked list." width="1720" height="1100" loading="lazy"></a>
+        <figcaption>Playlist page, playlist.html · select the image to open it full size</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="plan-footer">
+    <p>TuneVault Web App Plan · Jacob Mumford · WDD 131 · Brigham Young University–Idaho</p>
+  </footer>
+</body>
+</html>

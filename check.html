@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TuneVault self-check</title>
+  <meta name="robots" content="noindex">
+</head>
+<body>
+  <!-- Self-check for the shared logic. Open this page and read the console: "self-check passed" or the failed asserts. -->
+  <button class="menu-toggle"></button><nav id="site-nav"></nav><span id="year"></span><span id="modified"></span>
+  <script src="scripts/library.js"></script>
+  <script src="scripts/player.js"></script>
+  <script>
+    const saved = { ...localStorage };
+    localStorage.clear();
+    const ok = (cond, msg) => { console.assert(cond, msg); return cond; };
+    const results = [
+      ok(shuffle([1, 2, 3, 4]).sort().join() === "1,2,3,4", "shuffle keeps every item"),
+      ok(fmt(65) === "1:05" && fmt(NaN) === "0:00", "fmt formats m:ss and handles NaN"),
+      ok(library.every(p => p.tracks.every(Boolean)), "every track id in library.js points to a song"),
+      ok((localStorage.setItem("tv-recent", "{bad json"), store.get("tv-recent", []).length === 0), "bad JSON falls back"),
+      ok((localStorage.setItem("tv-recent", "[null]"), store.get("tv-recent", []).length === 0), "null entries are dropped"),
+      ok((localStorage.setItem("tv-volume", '"loud"'), store.get("tv-volume", 0.8) === 0.8), "wrong type falls back")
+    ];
+    localStorage.clear();
+    const all = library.flatMap(p => p.tracks);
+    all.forEach((t, i) => playQueue(all, i, "check"));
+    results.push(ok(store.get("tv-recent", []).length === 5, "recently played keeps 5"));
+    results.push(ok(toggleFavorite("x") && !toggleFavorite("x"), "favorite toggles on and off"));
+    audio.pause();
+    localStorage.clear();
+    Object.entries(saved).forEach(([k, v]) => localStorage.setItem(k, v));
+    if (results.every(Boolean)) console.log("self-check passed");
+  </script>
+</body>
+</html>

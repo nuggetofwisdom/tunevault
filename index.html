@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TuneVault | Your team's playlists</title>
+  <meta name="description" content="TuneVault plays the playlists our team has saved to our own server. Search, pick a playlist and press play.">
+  <meta name="author" content="Jacob Mumford">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="images/tunevault-icon.svg">
+  <link rel="stylesheet" href="styles/tunevault.css">
+  <script src="scripts/library.js" defer></script>
+  <script src="scripts/player.js" defer></script>
+  <script src="scripts/home.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="images/tunevault-icon.svg" alt="" width="32" height="32">TuneVault</a>
+    <button class="menu-toggle ghost" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+    </button>
+    <nav id="site-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="index.html#playlists">Playlists</a>
+      <a href="index.html#request">Request a playlist</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Your team's playlists, stored at home</h1>
+      <p>TuneVault plays the playlists our team has saved to our own server. Search for a song, pick a playlist, and press play.</p>
+      <label class="search">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <span class="visually-hidden">Search</span>
+        <input id="search" type="search" placeholder="Search songs and artists" autocomplete="off">
+      </label>
+    </section>
+
+    <section id="playlists">
+      <h2>Team playlists</h2>
+      <p class="section-note">Synced from Spotify and stored on the TuneVault server. Choose one to see every song.</p>
+      <p class="empty" id="no-results" hidden></p>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section id="recent-section">
+      <h2>Recently played</h2>
+      <p class="section-note">Picks up where you left off on this device.</p>
+      <ol class="recent" id="recent"></ol>
+    </section>
+
+    <section id="request">
+      <h2>Request a playlist</h2>
+      <p class="section-note">Paste a link to a public Spotify playlist. The server checks for new requests every night and adds the songs to the library.</p>
+      <div class="request-layout">
+        <form id="request-form" class="card" novalidate>
+          <label>Your name
+            <select name="name">
+              <option value="">Choose your name</option>
+            </select>
+          </label>
+          <label>Playlist name
+            <input name="playlist" type="text" autocomplete="off">
+          </label>
+          <label>Spotify playlist link
+            <input name="link" type="url" placeholder="https://open.spotify.com/playlist/…" autocomplete="off">
+          </label>
+          <button class="primary" type="submit">Send request</button>
+          <p class="form-msg" id="form-msg" aria-live="polite"></p>
+        </form>
+        <div class="card">
+          <h3>Pending requests</h3>
+          <table class="requests">
+            <thead><tr><th scope="col">Playlist</th><th scope="col">Requested by</th><th scope="col">Date</th><th scope="col">Status</th></tr></thead>
+            <tbody id="requests"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> TuneVault · Built by Jacob Mumford for WDD 131</p>
+    <p>Last modified: <span id="modified"></span></p>
+    <p>Demo songs are Creative Commons tracks. Credits are listed on each song.</p>
+  </footer>
+</body>
+</html>

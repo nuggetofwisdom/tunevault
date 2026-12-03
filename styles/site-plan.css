@@ -1,0 +1,638 @@
+/* =========================================================
+   TuneVault brand — colors and fonts
+   ========================================================= */
+:root {
+  --midnight: #0F1420;   /* app page background */
+  --graphite: #1E2636;   /* cards, header, player bar */
+  --brass: #F2A93B;      /* accent: primary button, active song, sync light */
+  --signal: #5CC8D6;     /* links, progress bar, focus ring */
+  --paper: #F3F1EC;      /* main text on dark */
+  --muted: #9AA3B2;      /* artist names, labels on dark */
+
+  --heading-font: "Space Grotesk", sans-serif;
+  --body-font: "Inter", sans-serif;
+  --mono-font: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  /* Plan page: warm light neutrals */
+  --page: #F7F4EE;
+  --card: #FDFBF7;
+  --raised: #EFE9DF;
+  --ink: #1F1B16;
+  --ink-2: #5E554A;
+  --ink-3: #7B7266;
+  --hairline: rgba(31, 27, 22, 0.09);
+  --hairline-dark: rgba(243, 241, 236, 0.08);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--body-font);
+  font-size: 16px;
+  line-height: 26px;
+}
+
+h1, h2, h3 {
+  font-family: var(--heading-font);
+  font-weight: 500;
+  color: var(--ink);
+}
+
+h2 {
+  font-size: 28px;
+  line-height: 32px;
+  letter-spacing: -0.01em;
+  margin: 0 0 16px;
+}
+
+h3 {
+  font-size: 18px;
+  line-height: 24px;
+  margin: 32px 0 12px;
+}
+
+p { margin: 0 0 16px; }
+
+a {
+  color: var(--ink);
+  text-decoration-color: var(--ink-3);
+  text-underline-offset: 3px;
+  transition: color 150ms var(--ease), text-decoration-color 150ms var(--ease);
+}
+a:hover { text-decoration-color: var(--ink); }
+
+a:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+code {
+  font-family: var(--mono-font);
+  font-size: 14px;
+  background: var(--raised);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* =========================================================
+   Header and section navigation
+   ========================================================= */
+.plan-header {
+  background: var(--midnight);
+  color: var(--paper);
+}
+
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 24px 40px;
+}
+
+.header-mark {
+  display: block;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 24px;
+}
+
+.plan-header h1 {
+  color: var(--paper);
+  font-size: clamp(40px, 6vw, 56px);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin: 8px 0 12px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.byline {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.toc {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 24px;
+  padding: 12px 24px;
+  background: var(--graphite);
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.toc a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.toc a:hover,
+.toc a:focus-visible { color: var(--paper); }
+
+/* =========================================================
+   Layout
+   ========================================================= */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px 24px 64px;
+}
+
+section {
+  padding: 48px 0 32px;
+  border-bottom: 1px solid var(--hairline);
+  scroll-margin-top: 48px;
+}
+
+section:last-child { border-bottom: none; }
+
+.lede {
+  color: var(--ink-2);
+  max-width: 44rem;
+}
+
+.note {
+  background: var(--card);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  padding: 16px 20px;
+  color: var(--ink-2);
+}
+
+/* =========================================================
+   Tables and code blocks
+   ========================================================= */
+table.pages {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  border: 1px solid var(--hairline);
+}
+
+table.pages th,
+table.pages td {
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--hairline);
+  vertical-align: top;
+}
+
+table.pages th {
+  background: var(--raised);
+  font-weight: 500;
+  font-size: 14px;
+}
+
+pre {
+  font-family: var(--mono-font);
+  font-size: 14px;
+  line-height: 22px;
+  overflow-x: auto;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin: 0 0 16px;
+}
+
+pre.tree {
+  background: var(--card);
+  border: 1px solid var(--hairline);
+  color: var(--ink-2);
+}
+
+pre.pseudo {
+  background: var(--midnight);
+  color: var(--paper);
+}
+
+/* =========================================================
+   Logo
+   ========================================================= */
+.logo-figure {
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--hairline);
+  border-radius: 16px;
+  padding: 32px;
+}
+
+.logo-figure img {
+  display: block;
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+}
+
+.logo-variants {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.logo-variants img {
+  width: 64px;
+  height: 64px;
+}
+
+figcaption {
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--ink-2);
+  margin-top: 16px;
+}
+
+/* =========================================================
+   Color swatches
+   ========================================================= */
+.swatches {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.swatch {
+  background: var(--card);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  overflow: hidden;
+  padding-bottom: 12px;
+}
+
+.swatch .chip {
+  display: block;
+  height: 80px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.swatch strong {
+  display: block;
+  font-weight: 500;
+  font-size: 15px;
+  padding: 12px 12px 0;
+}
+
+.swatch .hex {
+  display: block;
+  font-family: var(--mono-font);
+  font-size: 13px;
+  color: var(--ink-2);
+  padding: 0 12px;
+}
+
+.swatch small {
+  display: block;
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--ink-3);
+  padding: 4px 12px 0;
+}
+
+.midnight .chip { background: var(--midnight); }
+.graphite .chip { background: var(--graphite); }
+.brass .chip    { background: var(--brass); }
+.signal .chip   { background: var(--signal); }
+.paper .chip    { background: var(--paper); }
+.muted .chip    { background: var(--muted); }
+
+/* =========================================================
+   The moment: a now-playing card in the real theme
+   ========================================================= */
+.player-demo {
+  background: var(--midnight);
+  border-radius: 16px;
+  padding: 24px;
+  color: var(--paper);
+  display: grid;
+  gap: 24px;
+}
+
+.pd-top {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Album cover drawn in code: dusk over a lake */
+.pd-cover {
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 68% 58%, #F7C76A 0 9%, transparent 10%),
+    linear-gradient(180deg, #2A2F4A 0%, #6B4A5C 38%, #D98B4E 58%, #3A3446 58.5%, #1B2133 100%);
+}
+
+.pd-cover::after {
+  content: "";
+  position: absolute;
+  left: 52%;
+  top: 60%;
+  width: 34%;
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(247, 199, 106, 0.55);
+  box-shadow: 4px 7px 0 -1px rgba(247, 199, 106, 0.35), -2px 14px 0 -1px rgba(247, 199, 106, 0.2);
+}
+
+.pd-kicker {
+  margin: 0 0 4px;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--muted);
+}
+
+.pd-title {
+  margin: 0 0 4px;
+  font-family: var(--heading-font);
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 32px;
+  letter-spacing: -0.01em;
+  color: var(--paper);
+}
+
+.pd-meta {
+  margin: 0 0 16px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature: the sync light */
+.sync-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--mono-font);
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--muted);
+}
+
+.sync-light::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--brass);
+}
+
+.pd-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.pd-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.pd-btn.primary { background: var(--brass); color: var(--midnight); }
+.pd-btn.secondary {
+  background: var(--graphite);
+  color: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--hairline-dark);
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+
+.icon.filled { fill: currentColor; }
+
+.pd-tracks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.pd-tracks li {
+  display: grid;
+  grid-template-columns: 24px 1fr auto;
+  gap: 12px;
+  align-items: center;
+  height: 44px;
+  padding: 0 12px;
+  border-bottom: 1px solid var(--hairline-dark);
+  font-size: 14px;
+  color: var(--paper);
+}
+
+.pd-tracks .num {
+  font-family: var(--mono-font);
+  font-size: 12px;
+  color: var(--muted);
+  text-align: right;
+}
+
+.pd-tracks .artist { color: var(--muted); }
+
+.pd-tracks .time {
+  font-family: var(--mono-font);
+  font-size: 12px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.pd-tracks li.active {
+  background: var(--graphite);
+  border-radius: 8px;
+  border-bottom-color: transparent;
+}
+
+.pd-tracks li.active .num,
+.pd-tracks li.active .song { color: var(--brass); }
+
+.pd-bar {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 12px;
+  align-items: center;
+  font-family: var(--mono-font);
+  font-size: 12px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.pd-progress {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--graphite);
+  overflow: hidden;
+}
+
+.pd-progress span {
+  display: block;
+  width: 40%;
+  height: 100%;
+  background: var(--signal);
+}
+
+.demo-caption {
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--ink-3);
+  margin-top: 12px;
+}
+
+/* =========================================================
+   Fonts
+   ========================================================= */
+.font-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.font-card {
+  background: var(--card);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.font-card p { margin: 0 0 12px; }
+.font-card p:last-child { margin-bottom: 0; color: var(--ink-2); font-size: 15px; line-height: 24px; }
+
+.font-name {
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--ink-3);
+}
+
+.sample-heading {
+  font-family: var(--heading-font);
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 32px;
+  letter-spacing: -0.01em;
+}
+
+.sample-body {
+  font-family: var(--body-font);
+  font-size: 18px;
+  line-height: 28px;
+}
+
+/* =========================================================
+   Dynamic elements, content copy
+   ========================================================= */
+.dynamic-list { padding-left: 24px; }
+.dynamic-list li { margin-bottom: 12px; padding-left: 4px; }
+.dynamic-list li::marker { color: var(--ink-3); font-family: var(--mono-font); font-size: 14px; }
+
+dl.copy {
+  display: grid;
+  grid-template-columns: minmax(160px, 220px) 1fr;
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+dl.copy dt,
+dl.copy dd {
+  margin: 0;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+dl.copy dt {
+  font-size: 14px;
+  color: var(--ink-2);
+  background: var(--raised);
+}
+
+dl.copy dt:last-of-type,
+dl.copy dd:last-of-type { border-bottom: none; }
+
+/* =========================================================
+   Wireframes
+   ========================================================= */
+.wireframe {
+  margin: 24px 0 32px;
+  background: var(--card);
+  border: 1px solid var(--hairline);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.wireframe img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.wireframe figcaption { margin-top: 12px; }
+
+/* =========================================================
+   Footer
+   ========================================================= */
+.plan-footer {
+  background: var(--midnight);
+  color: var(--muted);
+  text-align: center;
+  padding: 24px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.plan-footer p { margin: 0; }
+
+/* =========================================================
+   Small screens
+   ========================================================= */
+@media (max-width: 600px) {
+  .header-inner { padding: 40px 20px 32px; }
+  main { padding: 8px 20px 48px; }
+  .toc { justify-content: flex-start; gap: 4px 16px; padding: 12px 20px; }
+  h2 { font-size: 24px; line-height: 28px; }
+  dl.copy { grid-template-columns: 1fr; }
+  dl.copy dt { border-bottom: none; padding-bottom: 4px; }
+  table.pages th, table.pages td { padding: 12px; }
+  .pd-top { grid-template-columns: 1fr; }
+  .pd-tracks .artist { display: none; }
+}
+
+.font-grid + .note { margin-top: 12px; }

@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1720 1400" width="1720" height="1400" role="img" aria-labelledby="t">
+  <title id="t">Wireframe: TuneVault home page (index.html), desktop and mobile</title>
+  <rect width="1720" height="1400" fill="#FFFFFF"/>
+  <text x="40" y="40" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" fill="#333333">Home page · index.html</text>
+  <text x="40" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#666">Desktop (1200px)</text>
+  <rect x="40" y="80" width="1200" height="1268" rx="0" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="2"/>
+  <rect x="40" y="80" width="1200" height="64" rx="0" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="56" y="94" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="74" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="#333333">logo</text>
+  <text x="102" y="119" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#333333">TuneVault</text>
+  <text x="860" y="119" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Home</text>
+  <text x="940" y="119" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Playlists</text>
+  <text x="1050" y="119" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Request a playlist</text>
+  <rect x="80" y="176" width="1120" height="170" rx="4" fill="#EDEDED" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="112" y="230" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" text-anchor="start" fill="#333333">Your team’s playlists, stored at home</text>
+  <rect x="112" y="252" width="560" height="6" rx="3" fill="#BDBDBD"/>
+  <rect x="112" y="266" width="336.0" height="6" rx="3" fill="#BDBDBD"/>
+  <rect x="112" y="290" width="620" height="40" rx="20" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(132 302) scale(0.6666666666666666)" fill="none" stroke="#777" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></g>
+  <text x="158" y="315" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#777">Search songs and artists</text>
+  <text x="752" y="316" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">← filters cards and songs as you type</text>
+  <text x="80" y="392" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#333333">Team playlists</text>
+  <rect x="80" y="406" width="252.0" height="6" rx="3" fill="#BDBDBD"/>
+  <rect x="80.0" y="430" width="262.0" height="270" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="94.0" y="444" width="234.0" height="172.0" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M94.0 444 L328.0 616.0 M328.0 444 L94.0 616.0" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="94.0" y="640.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#333333">Playlist name</text>
+  <text x="94.0" y="662.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333">24 songs · by Jacob</text>
+  <rect x="284.0" y="640.0" width="44" height="32" rx="8" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(298.0 648.0) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3" fill="#333333"/></g>
+  <rect x="366.0" y="430" width="262.0" height="270" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="380.0" y="444" width="234.0" height="172.0" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M380.0 444 L614.0 616.0 M614.0 444 L380.0 616.0" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="380.0" y="640.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#333333">Playlist name</text>
+  <text x="380.0" y="662.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333">24 songs · by Jacob</text>
+  <rect x="570.0" y="640.0" width="44" height="32" rx="8" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(584.0 648.0) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3" fill="#333333"/></g>
+  <rect x="652.0" y="430" width="262.0" height="270" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="666.0" y="444" width="234.0" height="172.0" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M666.0 444 L900.0 616.0 M900.0 444 L666.0 616.0" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="666.0" y="640.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#333333">Playlist name</text>
+  <text x="666.0" y="662.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333">24 songs · by Jacob</text>
+  <rect x="856.0" y="640.0" width="44" height="32" rx="8" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(870.0 648.0) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3" fill="#333333"/></g>
+  <rect x="938.0" y="430" width="262.0" height="270" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="952.0" y="444" width="234.0" height="172.0" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M952.0 444 L1186.0 616.0 M1186.0 444 L952.0 616.0" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="952.0" y="640.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#333333">Playlist name</text>
+  <text x="952.0" y="662.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333">24 songs · by Jacob</text>
+  <rect x="1142.0" y="640.0" width="44" height="32" rx="8" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(1156.0 648.0) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3" fill="#333333"/></g>
+  <text x="80" y="724" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">Cards built with JavaScript from library data (map + template literals). Click card → playlist.html?id=…</text>
+  <text x="80" y="774" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#333333">Recently played</text>
+  <rect x="80" y="790" width="520" height="260" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="94" y="804" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M94 804 L130 840 M130 804 L94 840" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="142" y="820" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#333333">Song title 1</text>
+  <text x="142" y="837" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333333">Artist · Playlist</text>
+  <g transform="translate(560 814) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <rect x="94" y="852" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M94 852 L130 888 M130 852 L94 888" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="142" y="868" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#333333">Song title 2</text>
+  <text x="142" y="885" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333333">Artist · Playlist</text>
+  <g transform="translate(560 862) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <rect x="94" y="900" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M94 900 L130 936 M130 900 L94 936" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="142" y="916" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#333333">Song title 3</text>
+  <text x="142" y="933" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333333">Artist · Playlist</text>
+  <g transform="translate(560 910) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <rect x="94" y="948" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M94 948 L130 984 M130 948 L94 984" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="142" y="964" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#333333">Song title 4</text>
+  <text x="142" y="981" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333333">Artist · Playlist</text>
+  <g transform="translate(560 958) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <rect x="94" y="996" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M94 996 L130 1032 M130 996 L94 1032" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="142" y="1012" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#333333">Song title 5</text>
+  <text x="142" y="1029" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333333">Artist · Playlist</text>
+  <g transform="translate(560 1006) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <text x="80" y="1074" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">Saved in localStorage (last 5 songs)</text>
+  <text x="640" y="774" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#333333">Request a playlist</text>
+  <rect x="640" y="790" width="560" height="400" rx="4" fill="#EDEDED" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="664" y="820" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#333333">Your name</text>
+  <rect x="664" y="830" width="512" height="36" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="676" y="854" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#888">▾ select</text>
+  <text x="664" y="890" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#333333">Playlist name</text>
+  <rect x="664" y="900" width="512" height="36" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="664" y="960" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#333333">Spotify playlist link</text>
+  <rect x="664" y="970" width="512" height="36" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="676" y="994" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#888">https://open.spotify.com/playlist/…</text>
+  <rect x="664" y="1030" width="160" height="40" rx="8" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="744.0" y="1054.6666666666667" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">Send request</text>
+  <text x="840" y="1055" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">validated before saving</text>
+  <text x="664" y="1100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#333333">Pending requests</text>
+  <rect x="664" y="1110" width="512" height="64" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="676" y="1132" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#333333">Playlist      Requested by      Date      Status</text>
+  <rect x="676" y="1146" width="480" height="6" rx="3" fill="#BDBDBD"/>
+  <rect x="676" y="1158" width="288.0" height="6" rx="3" fill="#BDBDBD"/>
+  <rect x="40" y="1204" width="1200" height="70" rx="0" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="640.0" y="1234" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#333333">© 2026 TuneVault · Built by Jacob Mumford for WDD 131</text>
+  <text x="640.0" y="1256" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333333">Last modified: (date) · Demo audio credits</text>
+  <rect x="40" y="1276" width="1200" height="72" rx="0" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="2"/>
+  <rect x="54" y="1288" width="48" height="48" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M54 1288 L102 1336 M102 1288 L54 1336" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="114" y="1308" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#333333">Song title</text>
+  <text x="114" y="1328" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333">Artist</text>
+  <rect x="556.0" y="1288" width="36" height="28" rx="8" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(566.0 1294.0) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="19 20 9 12 19 4 19 20" fill="#333333"/><line x1="5" x2="5" y1="19" y2="5"/></g>
+  <rect x="618.0" y="1284" width="44" height="36" rx="8" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(632.0 1294.0) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3" fill="#333333"/></g>
+  <rect x="688.0" y="1288" width="36" height="28" rx="8" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(698.0 1294.0) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 4 15 12 5 20 5 4" fill="#333333"/><line x1="19" x2="19" y1="5" y2="19"/></g>
+  <text x="440.0" y="1338" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333333">0:42</text>
+  <rect x="475.0" y="1330" width="330" height="8" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="475.0" y="1330" width="110" height="8" rx="4" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="815.0" y="1338" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333333">3:31</text>
+  <g transform="translate(1036 1305) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/></g>
+  <rect x="1065" y="1309" width="120" height="8" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="1065" y="1309" width="80" height="8" rx="4" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(1196 1305) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.972a4 4 0 0 1 3.6 2.2"/><path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45"/></g>
+  <text x="1240" y="1368" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#8A5A00">Player bar is fixed to the bottom of the screen on every page</text>
+  <text x="1320" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#666">Mobile (360px)</text>
+  <rect x="1320" y="80" width="360" height="1180" rx="18" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="2"/>
+  <rect x="1320" y="80" width="360" height="64" rx="0" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="1336" y="94" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="1354" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="#333333">logo</text>
+  <text x="1382" y="119" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#333333">TuneVault</text>
+  <rect x="1634" y="102" width="28" height="4" rx="2" fill="#333333"/>
+  <rect x="1634" y="111" width="28" height="4" rx="2" fill="#333333"/>
+  <rect x="1634" y="120" width="28" height="4" rx="2" fill="#333333"/>
+  <text x="1670" y="170" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#8A5A00">Menu button opens the nav</text>
+  <rect x="1336" y="184" width="328" height="150" rx="4" fill="#EDEDED" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="1352" y="220" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="start" fill="#333333">Your team’s playlists,</text>
+  <text x="1352" y="242" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="start" fill="#333333">stored at home</text>
+  <rect x="1352" y="270" width="296" height="36" rx="18" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(1366 280) scale(0.6666666666666666)" fill="none" stroke="#777" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></g>
+  <text x="1390" y="293" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#777">Search</text>
+  <text x="1336" y="370" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="start" fill="#333333">Team playlists</text>
+  <rect x="1336.0" y="384" width="157.0" height="196" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="1346.0" y="394" width="137.0" height="137.0" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M1346.0 394 L1483.0 531.0 M1483.0 394 L1346.0 531.0" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="1346.0" y="553.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#333333">Playlist name</text>
+  <text x="1346.0" y="571.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333333">24 songs</text>
+  <rect x="1507.0" y="384" width="157.0" height="196" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="1517.0" y="394" width="137.0" height="137.0" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M1517.0 394 L1654.0 531.0 M1654.0 394 L1517.0 531.0" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="1517.0" y="553.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#333333">Playlist name</text>
+  <text x="1517.0" y="571.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333333">24 songs</text>
+  <rect x="1336.0" y="594" width="157.0" height="196" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="1346.0" y="604" width="137.0" height="137.0" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M1346.0 604 L1483.0 741.0 M1483.0 604 L1346.0 741.0" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="1346.0" y="763.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#333333">Playlist name</text>
+  <text x="1346.0" y="781.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333333">24 songs</text>
+  <rect x="1507.0" y="594" width="157.0" height="196" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="1517.0" y="604" width="137.0" height="137.0" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M1517.0 604 L1654.0 741.0 M1654.0 604 L1517.0 741.0" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="1517.0" y="763.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#333333">Playlist name</text>
+  <text x="1517.0" y="781.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333333">24 songs</text>
+  <text x="1336" y="820" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">Grid: 2 columns on phones, 4 on desktop</text>
+  <text x="1336" y="860" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="start" fill="#333333">Recently played</text>
+  <rect x="1336" y="874" width="328" height="130" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="1348" y="886" width="30" height="30" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M1348 886 L1378 916 M1378 886 L1348 916" stroke="#BDBDBD" stroke-width="1.2"/>
+  <rect x="1390" y="894" width="180" height="6" rx="3" fill="#BDBDBD"/>
+  <rect x="1390" y="904" width="108.0" height="6" rx="3" fill="#BDBDBD"/>
+  <rect x="1348" y="926" width="30" height="30" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M1348 926 L1378 956 M1378 926 L1348 956" stroke="#BDBDBD" stroke-width="1.2"/>
+  <rect x="1390" y="934" width="180" height="6" rx="3" fill="#BDBDBD"/>
+  <rect x="1390" y="944" width="108.0" height="6" rx="3" fill="#BDBDBD"/>
+  <rect x="1348" y="966" width="30" height="30" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M1348 966 L1378 996 M1378 966 L1348 996" stroke="#BDBDBD" stroke-width="1.2"/>
+  <rect x="1390" y="974" width="180" height="6" rx="3" fill="#BDBDBD"/>
+  <rect x="1390" y="984" width="108.0" height="6" rx="3" fill="#BDBDBD"/>
+  <text x="1336" y="1040" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="start" fill="#333333">Request a playlist</text>
+  <rect x="1336" y="1054" width="328" height="80" rx="4" fill="#EDEDED" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="1350" y="1072" width="300" height="6" rx="3" fill="#BDBDBD"/>
+  <rect x="1350" y="1088" width="300" height="6" rx="3" fill="#BDBDBD"/>
+  <rect x="1350" y="1104" width="180.0" height="6" rx="3" fill="#BDBDBD"/>
+  <rect x="1322" y="1148" width="356" height="72" rx="0" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="2"/>
+  <rect x="1336" y="1160" width="48" height="48" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M1336 1160 L1384 1208 M1384 1160 L1336 1208" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="1396" y="1180" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#333333">Song title</text>
+  <text x="1396" y="1200" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333">Artist</text>
+  <rect x="1616" y="1166" width="44" height="36" rx="8" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(1630.0 1176.0) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3" fill="#333333"/></g>
+  <text x="1336" y="1246" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">Player bar is fixed to the bottom</text>
+</svg>
