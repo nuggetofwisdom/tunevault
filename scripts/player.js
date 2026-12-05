@@ -1,178 +1,229 @@
-// Shared by both pages: storage, icons, the audio player bar, the menu and the footer.
-// shortcut: the queue lives in memory, so playback stops when you change pages; save queue and position to localStorage if that matters.
+// The one YouTube player and the queue. YouTube's embed rules: the player stays visible, at least 200 px tall, ads untouched.
+const Player = (() => {
+  const el = id => document.getElementById(id);
+  let yt = null;
+  let ytReady = false;
+  let apiReady = false;
+  let playing = false;
+  let seeking = false;
+  let source = [];   // the songs in the order they were given
+  let order = [];    // the songs in play order (shuffled or not); same objects as source
+  let index = -1;
+  let sourceId = "";
+  const failed = new Set(); // ids of songs that refused to play in the embed
 
-const store = {
-  get(key, fallback) {
-    try {
-      const value = JSON.parse(localStorage.getItem(key));
-      if (Array.isArray(fallback)) return Array.isArray(value) ? value.filter(Boolean) : fallback;
-      return typeof value === typeof fallback ? value : fallback;
-    } catch {
-      return fallback;
-    }
-  },
-  set(key, value) {
-    try {
-      localStorage.setItem(key, JSON.stringify(value));
-    } catch {
-      // storage is full or blocked: the site still works, it just won't remember
-    }
+  let shuffleOn = store.get("tv-shuffle", false);
+  let repeat = store.get("tv-repeat", "off");
+  if (!["off", "all", "one"].includes(repeat)) repeat = "off";
+  const volume = () => volumeFrom(store.get("tv-volume", 80));
+
+  const failedIndexes = () => new Set(order.flatMap((s, i) => (failed.has(s.id) ? [i] : [])));
+
+  function ensurePlayer() {
+    if (yt || !apiReady) return;
+    yt = new YT.Player("yt-player", {
+      width: "100%",
+      height: "100%",
+      playerVars: { playsinline: 1, rel: 0 },
+      events: {
+        onReady() {
+          ytReady = true;
+          yt.setVolume(volume());
+          if (index >= 0) yt.loadVideoById(order[index].id);
+        },
+        onStateChange(e) {
+          if (e.data === YT.PlayerState.ENDED) return next(true);
+          if (e.data === YT.PlayerState.PLAYING) playing = true;
+          if (e.data === YT.PlayerState.PAUSED) playing = false;
+          paint();
+        },
+        onError(e) {
+          const why = e.data === 101 || e.data === 150 ? "can't play outside YouTube" : e.data === 100 ? "was removed from YouTube" : "wouldn't play";
+          failed.add(order[index].id);
+          const j = nextPlayable(index, order.length, repeat, failedIndexes());
+          playing = false;
+          if (j === -1) {
+            toast("None of the songs left in the queue can play here");
+            return paint();
+          }
+          toast(`${order[index].title} ${why}, so it was skipped`);
+          load(j);
+        }
+      }
+    });
   }
-};
 
-const esc = text => String(text).replace(/[&<>"']/g, ch => `&#${ch.charCodeAt(0)};`);
-
-const iconPaths = {
-  play: '<polygon points="6 3 20 12 6 21 6 3"/>',
-  pause: '<rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/>',
-  back: '<polygon points="19 20 9 12 19 4 19 20"/><line x1="5" x2="5" y1="19" y2="5"/>',
-  next: '<polygon points="5 4 15 12 5 20 5 4"/><line x1="19" x2="19" y1="5" y2="19"/>',
-  shuffle: '<path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.972a4 4 0 0 1 3.6 2.2"/><path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45"/>',
-  heart: '<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>',
-  volume: '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>'
-};
-
-const icon = name => `<svg class="icon icon-${name}" viewBox="0 0 24 24" aria-hidden="true">${iconPaths[name]}</svg>`;
-
-const fmt = seconds => {
-  if (!Number.isFinite(seconds)) return "0:00";
-  const s = Math.floor(seconds);
-  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
-};
-
-function shuffle(tracks) {
-  const copy = [...tracks];
-  for (let i = copy.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [copy[i], copy[j]] = [copy[j], copy[i]];
+  function load(i) {
+    index = i;
+    const song = order[i];
+    document.body.classList.add("has-song");
+    if (ytReady) yt.loadVideoById(song.id);
+    else ensurePlayer();
+    store.set("tv-recent", addRecent(songsOnly(store.get("tv-recent", [])), song));
+    document.dispatchEvent(new CustomEvent("trackchange", { detail: { song, sourceId } }));
+    paint();
   }
-  return copy;
+
+  // auto: the song ended on its own, so repeat-one replays it
+  function next(auto = false) {
+    if (index < 0) return;
+    if (auto && repeat === "one") {
+      yt.seekTo(0, true);
+      return yt.playVideo();
+    }
+    const j = nextPlayable(index, order.length, repeat, failedIndexes());
+    if (j === -1) {
+      playing = false;
+      return paint();
+    }
+    load(j);
+  }
+
+  function prev() {
+    if (index < 0) return;
+    if (!ytReady || index === 0 || yt.getCurrentTime() > 3) return ytReady && yt.seekTo(0, true);
+    load(index - 1);
+  }
+
+  function playQueue(songs, start = 0, id = "") {
+    if (!songs.length) return;
+    source = songs.map(s => ({ ...s }));
+    failed.clear();
+    sourceId = id;
+    const first = source[start];
+    order = shuffleOn ? [first, ...shuffle(source.filter(s => s !== first))] : [...source];
+    load(shuffleOn ? 0 : start);
+  }
+
+  function playNext(song) {
+    if (index < 0) return playQueue([song]);
+    const copy = { ...song };
+    order.splice(index + 1, 0, copy);
+    source.splice(source.indexOf(order[index]) + 1, 0, copy);
+    paint();
+  }
+
+  function addToQueue(song) {
+    if (index < 0) return playQueue([song]);
+    const copy = { ...song };
+    order.push(copy);
+    source.push(copy);
+    paint();
+  }
+
+  function setShuffle(on) {
+    shuffleOn = on;
+    store.set("tv-shuffle", on);
+    if (index >= 0) {
+      const current = order[index];
+      order = on ? [current, ...shuffle(source.filter(s => s !== current))] : [...source];
+      index = order.indexOf(current);
+    }
+    paint();
+  }
+
+  function togglePlay() {
+    if (index < 0 || !ytReady) return;
+    if (playing) yt.pauseVideo();
+    else yt.playVideo();
+  }
+
+  function setIcon(button, name) {
+    button.innerHTML = icon(name);
+  }
+
+  function paint() {
+    const song = order[index];
+    el("bar-title").textContent = song ? song.title : "Nothing playing";
+    el("bar-channel").textContent = song ? song.channel : "";
+    el("bar-thumb").src = song ? song.thumb : "images/tunevault-icon.svg";
+    el("np-title").textContent = song ? song.title : "Nothing playing";
+    el("np-channel").textContent = song ? song.channel : "";
+    el("np-like").hidden = !song;
+    if (song) {
+      el("np-like").setAttribute("aria-pressed", Library.isLiked(song.id));
+      el("np-like").setAttribute("aria-label", `Like ${song.title}`);
+    }
+    setIcon(el("btn-play"), playing ? "pause" : "play");
+    el("btn-play").setAttribute("aria-label", playing ? "Pause" : "Play");
+    el("btn-shuffle").setAttribute("aria-pressed", shuffleOn);
+    setIcon(el("btn-repeat"), repeat === "one" ? "repeat-1" : "repeat");
+    el("btn-repeat").setAttribute("aria-pressed", repeat !== "off");
+    el("btn-repeat").setAttribute("aria-label", { off: "Repeat off", all: "Repeat all", one: "Repeat this song" }[repeat]);
+
+    const upcoming = index < 0 ? [] : order.slice(index + 1);
+    el("queue").innerHTML =
+      upcoming.slice(0, 30).map((s, k) => `
+        <li><button class="q-row" type="button" data-q="${index + 1 + k}">
+          <img class="thumb small" src="${esc(s.thumb)}" alt="" loading="lazy" width="32" height="32">
+          <span class="q-text"><span class="q-title">${esc(s.title)}</span><span class="q-channel">${esc(s.channel)}</span></span>
+        </button></li>`).join("") +
+      (upcoming.length > 30 ? `<li class="q-more mono">and ${upcoming.length - 30} more</li>` : "") +
+      (upcoming.length ? "" : `<li class="q-empty">${song ? "Nothing after this song" : "Songs you play line up here"}</li>`);
+  }
+
+  function showTime(current, duration) {
+    el("t-cur").textContent = fmt(current);
+    el("t-dur").textContent = fmt(duration);
+  }
+
+  setInterval(() => {
+    if (!ytReady || index < 0 || !playing || seeking) return;
+    const duration = yt.getDuration() || order[index].seconds;
+    const current = yt.getCurrentTime() || 0;
+    el("seek").max = Math.floor(duration);
+    el("seek").value = Math.floor(current);
+    showTime(current, duration);
+  }, 250);
+
+  el("btn-play").addEventListener("click", togglePlay);
+  el("btn-next").addEventListener("click", () => next());
+  el("btn-prev").addEventListener("click", prev);
+  el("btn-shuffle").addEventListener("click", () => setShuffle(!shuffleOn));
+  el("btn-repeat").addEventListener("click", () => {
+    repeat = { off: "all", all: "one", one: "off" }[repeat];
+    store.set("tv-repeat", repeat);
+    paint();
+  });
+  el("seek").addEventListener("input", e => {
+    seeking = true;
+    showTime(Number(e.target.value), Number(e.target.max));
+  });
+  el("seek").addEventListener("change", e => {
+    seeking = false;
+    if (ytReady && index >= 0) yt.seekTo(Number(e.target.value), true);
+  });
+  el("volume").value = volume();
+  el("volume").addEventListener("input", e => {
+    store.set("tv-volume", Number(e.target.value));
+    if (ytReady) yt.setVolume(Number(e.target.value));
+  });
+  el("np-like").addEventListener("click", () => {
+    Library.toggleLike(order[index]);
+    document.dispatchEvent(new Event("librarychange"));
+  });
+  el("queue").addEventListener("click", e => {
+    const row = e.target.closest("[data-q]");
+    if (row) load(Number(row.dataset.q));
+  });
+  document.addEventListener("librarychange", paint);
+  paint();
+
+  return {
+    playQueue,
+    playNext,
+    addToQueue,
+    setShuffle,
+    current: () => (index < 0 ? null : { song: order[index], sourceId }),
+    // made up front, so a later click loads the video inside the click and the browser allows sound
+    apiReady() {
+      apiReady = true;
+      ensurePlayer();
+    }
+  };
+})();
+
+// Called by https://www.youtube.com/iframe_api once it loads.
+function onYouTubeIframeAPIReady() {
+  Player.apiReady();
 }
-
-const isFavorite = id => store.get("tv-favorites", []).includes(id);
-
-function toggleFavorite(id) {
-  const favorites = store.get("tv-favorites", []);
-  const next = favorites.includes(id) ? favorites.filter(f => f !== id) : [...favorites, id];
-  store.set("tv-favorites", next);
-  return next.includes(id);
-}
-
-// ---------- player
-
-const audio = new Audio();
-let queue = [];
-let current = 0;
-let queuePlaylist = "";
-let seeking = false;
-
-const savedVolume = store.get("tv-volume", 0.8);
-audio.volume = savedVolume >= 0 && savedVolume <= 1 ? savedVolume : 0.8;
-
-document.body.insertAdjacentHTML("beforeend", `
-  <section class="player" aria-label="Player">
-    <div class="now">
-      <img class="now-cover" src="images/tunevault-icon.svg" alt="" width="48" height="48">
-      <div>
-        <p class="now-title">Nothing playing</p>
-        <p class="now-artist"></p>
-      </div>
-    </div>
-    <div class="transport">
-      <div class="buttons">
-        <button class="ghost" id="prev" type="button" aria-label="Previous song" disabled>${icon("back")}</button>
-        <button class="play" id="toggle" type="button" aria-label="Play" disabled>${icon("play")}</button>
-        <button class="ghost" id="next" type="button" aria-label="Next song" disabled>${icon("next")}</button>
-      </div>
-      <div class="progress">
-        <span class="time" id="elapsed">0:00</span>
-        <input id="seek" type="range" min="0" max="0" step="0.1" value="0" aria-label="Seek" disabled>
-        <span class="time" id="length">0:00</span>
-      </div>
-    </div>
-    <label class="volume">${icon("volume")}<span class="visually-hidden">Volume</span>
-      <input id="volume" type="range" min="0" max="1" step="0.05" value="${audio.volume}">
-    </label>
-  </section>`);
-
-const $ = selector => document.querySelector(selector);
-const toggleBtn = $("#toggle");
-const seek = $("#seek");
-
-function playQueue(tracks, start = 0, playlistId = "") {
-  queue = tracks;
-  current = start;
-  queuePlaylist = playlistId;
-  document.querySelectorAll(".player button, #seek").forEach(el => (el.disabled = false));
-  loadTrack();
-}
-
-function loadTrack() {
-  const track = queue[current];
-  audio.src = track.file;
-  audio.play().catch(() => {}); // blocked autoplay or a fast skip; the play button still works
-  $(".now-title").textContent = track.title;
-  $(".now-artist").textContent = track.artist;
-  const playlist = library.find(p => p.id === queuePlaylist);
-  $(".now-cover").src = playlist ? playlist.cover : "images/tunevault-icon.svg";
-
-  const recent = store.get("tv-recent", []).filter(r => r.song !== track.id);
-  store.set("tv-recent", [{ song: track.id, playlist: queuePlaylist }, ...recent].slice(0, 5));
-  document.dispatchEvent(new CustomEvent("trackchange", { detail: track }));
-}
-
-const currentTrackId = () => queue[current]?.id;
-
-toggleBtn.addEventListener("click", () => (audio.paused ? audio.play().catch(() => {}) : audio.pause()));
-
-function step(by) {
-  current = (current + by + queue.length) % queue.length;
-  loadTrack();
-}
-
-$("#next").addEventListener("click", () => step(1));
-audio.addEventListener("ended", () => step(1));
-$("#prev").addEventListener("click", () => {
-  if (audio.currentTime > 3 || current === 0) audio.currentTime = 0;
-  else step(-1);
-});
-
-const setPlaying = playing => {
-  toggleBtn.innerHTML = icon(playing ? "pause" : "play");
-  toggleBtn.setAttribute("aria-label", playing ? "Pause" : "Play");
-};
-audio.addEventListener("play", () => setPlaying(true));
-audio.addEventListener("pause", () => setPlaying(false));
-
-audio.addEventListener("loadedmetadata", () => {
-  seek.max = audio.duration;
-  $("#length").textContent = fmt(audio.duration);
-});
-audio.addEventListener("timeupdate", () => {
-  if (!seeking) seek.value = audio.currentTime;
-  $("#elapsed").textContent = fmt(audio.currentTime);
-});
-seek.addEventListener("input", () => {
-  seeking = true;
-  $("#elapsed").textContent = fmt(seek.value);
-});
-seek.addEventListener("change", () => {
-  audio.currentTime = seek.value;
-  seeking = false;
-});
-
-$("#volume").addEventListener("input", event => {
-  audio.volume = event.target.value;
-  store.set("tv-volume", audio.volume);
-});
-
-// ---------- menu and footer
-
-const menuBtn = $(".menu-toggle");
-menuBtn.addEventListener("click", () => {
-  const open = $("#site-nav").classList.toggle("open");
-  menuBtn.setAttribute("aria-expanded", open);
-});
-
-$("#year").textContent = new Date().getFullYear();
-$("#modified").textContent = document.lastModified;

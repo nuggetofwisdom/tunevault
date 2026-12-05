@@ -1,32 +1,40 @@
-// Demo library. The real site would load this from the team's server (stretch goal).
-const team = ["Jacob", "Maya", "Priya", "Tanner"];
+// Your playlists and liked songs, kept in localStorage (tv-playlists, tv-liked).
+const Library = {
+  all: () => store.get("tv-playlists", []),
+  get: id => Library.all().find(p => p.id === id),
+  save(playlists) {
+    store.set("tv-playlists", playlists);
+    return playlists;
+  },
+  // Applies change(playlist) to one playlist and saves; returns the updated playlist.
+  update(id, change) {
+    const playlists = Library.all();
+    const p = playlists.find(x => x.id === id);
+    if (!p) return undefined;
+    change(p);
+    Library.save(playlists);
+    return p;
+  },
+  create(name, songs = []) {
+    // id gets a counter so two playlists made in the same millisecond stay apart
+    const p = { id: "p" + Date.now().toString(36) + (Library.all().length).toString(36), name: name.trim() || "New playlist", songs };
+    Library.save([...Library.all(), p]);
+    return p;
+  },
+  rename: (id, name) => Library.update(id, p => { p.name = name.trim() || p.name; }),
+  remove: id => Library.save(Library.all().filter(p => p.id !== id)),
+  addSong: (id, song) => Library.update(id, p => { p.songs.push(song); }),
+  removeSong: (id, index) => Library.update(id, p => { p.songs.splice(index, 1); }),
+  move: (id, from, to) => Library.update(id, p => { p.songs = moveItem(p.songs, from, to); }),
+  copyStarter: starter => Library.create(starter.name, starter.songs.map(s => ({ ...s }))),
 
-const lastSync = "3:04 AM, Nov 28";
-
-const credit = {
-  text: "Demo audio made for TuneVault, CC0 1.0",
-  url: "https://creativecommons.org/publicdomain/zero/1.0/"
+  liked: () => store.get("tv-liked", []),
+  isLiked: songId => Library.liked().some(s => s.id === songId),
+  // Returns true when the song is now liked.
+  toggleLike(song) {
+    const liked = Library.liked();
+    const now = !liked.some(s => s.id === song.id);
+    store.set("tv-liked", now ? [song, ...liked] : liked.filter(s => s.id !== song.id));
+    return now;
+  }
 };
-
-// duration is in seconds
-const songs = [
-  { id: "low-tide", title: "Low Tide", artist: "Ember Hollow", album: "Shoreline", duration: 46 },
-  { id: "mile-marker-9", title: "Mile Marker 9", artist: "The Overpass", album: "Exit Ramps", duration: 43 },
-  { id: "snake-river-light", title: "Snake River Light", artist: "Juniper Kay", album: "Eastern Idaho", duration: 40 },
-  { id: "night-shift", title: "Night Shift", artist: "Ember Hollow", album: "Shoreline", duration: 38 },
-  { id: "porch-lights", title: "Porch Lights", artist: "Juniper Kay", album: "Eastern Idaho", duration: 38 },
-  { id: "late-library", title: "Late Library", artist: "The Overpass", album: "Exit Ramps", duration: 41 }
-].map(song => ({ ...song, file: `audio/${song.id}.mp3`, credit }));
-
-const findSong = id => songs.find(song => song.id === id);
-
-const library = [
-  { id: "road-trip", name: "Road Trip Mix", owner: "Jacob", trackIds: ["mile-marker-9", "snake-river-light", "low-tide", "porch-lights"] },
-  { id: "late-night", name: "Late Night Study", owner: "Maya", trackIds: ["late-library", "night-shift", "low-tide"] },
-  { id: "sunday", name: "Sunday Morning", owner: "Priya", trackIds: ["porch-lights", "snake-river-light", "late-library"] },
-  { id: "deep-focus", name: "Deep Focus", owner: "Tanner", trackIds: ["night-shift", "late-library", "low-tide", "mile-marker-9"] }
-].map(playlist => ({
-  ...playlist,
-  cover: `images/cover-${playlist.id}.svg`,
-  tracks: playlist.trackIds.map(findSong)
-}));

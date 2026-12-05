@@ -2,90 +2,104 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TuneVault | Your team's playlists</title>
-  <meta name="description" content="TuneVault plays the playlists our team has saved to our own server. Search, pick a playlist and press play.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TuneVault</title>
+  <meta name="description" content="A free music player in your browser. Search YouTube, make playlists, like songs and keep a queue.">
   <meta name="author" content="Jacob Mumford">
+  <link rel="icon" type="image/svg+xml" href="images/tunevault-icon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/svg+xml" href="images/tunevault-icon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500&display=swap">
   <link rel="stylesheet" href="styles/tunevault.css">
+  <script src="scripts/config.js" defer></script>
+  <script src="scripts/store.js" defer></script>
+  <script src="scripts/lib.js" defer></script>
+  <script src="scripts/youtube.js" defer></script>
   <script src="scripts/library.js" defer></script>
+  <script src="scripts/icons.js" defer></script>
   <script src="scripts/player.js" defer></script>
-  <script src="scripts/home.js" defer></script>
+  <script src="scripts/app.js" defer></script>
+  <!-- last, so onYouTubeIframeAPIReady in player.js exists before the API calls it -->
+  <script src="https://www.youtube.com/iframe_api" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="index.html"><img src="images/tunevault-icon.svg" alt="" width="32" height="32">TuneVault</a>
-    <button class="menu-toggle ghost" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
-      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
-    </button>
-    <nav id="site-nav" aria-label="Main">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="index.html#playlists">Playlists</a>
-      <a href="index.html#request">Request a playlist</a>
+  <a class="skip" href="#view">Skip to content</a>
+
+  <aside class="side pane" aria-label="Your library">
+    <a class="brand" href="#/"><img src="images/tunevault-icon.svg" alt="" width="24" height="24"><span>TuneVault</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-nav="home"><span data-icon="home"></span><span class="label">Home</span></a>
+      <a href="#/search" data-nav="search"><span data-icon="search"></span><span class="label">Search</span></a>
+      <a href="#/import" data-nav="import"><span data-icon="import"></span><span class="label">Import</span></a>
+      <a href="#/server" data-nav="server"><span data-icon="server"></span><span class="label">Server</span></a>
     </nav>
-  </header>
+    <div class="side-head">
+      <h2>Your playlists</h2>
+      <button class="icon-btn" type="button" data-action="new-playlist" aria-label="New playlist" title="New playlist"><span data-icon="plus"></span></button>
+    </div>
+    <ul class="pls" id="side-playlists"></ul>
+    <p class="foot mono"></p>
+  </aside>
 
-  <main>
-    <section class="hero">
-      <h1>Your team's playlists, stored at home</h1>
-      <p>TuneVault plays the playlists our team has saved to our own server. Search for a song, pick a playlist, and press play.</p>
-      <label class="search">
-        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-        <span class="visually-hidden">Search</span>
-        <input id="search" type="search" placeholder="Search songs and artists" autocomplete="off">
-      </label>
-    </section>
+  <main id="view" class="pane" tabindex="-1"></main>
 
-    <section id="playlists">
-      <h2>Team playlists</h2>
-      <p class="section-note">Synced from Spotify and stored on the TuneVault server. Choose one to see every song.</p>
-      <p class="empty" id="no-results" hidden></p>
-      <div class="grid" id="grid"></div>
-    </section>
-
-    <section id="recent-section">
-      <h2>Recently played</h2>
-      <p class="section-note">Picks up where you left off on this device.</p>
-      <ol class="recent" id="recent"></ol>
-    </section>
-
-    <section id="request">
-      <h2>Request a playlist</h2>
-      <p class="section-note">Paste a link to a public Spotify playlist. The server checks for new requests every night and adds the songs to the library.</p>
-      <div class="request-layout">
-        <form id="request-form" class="card" novalidate>
-          <label>Your name
-            <select name="name">
-              <option value="">Choose your name</option>
-            </select>
-          </label>
-          <label>Playlist name
-            <input name="playlist" type="text" autocomplete="off">
-          </label>
-          <label>Spotify playlist link
-            <input name="link" type="url" placeholder="https://open.spotify.com/playlist/…" autocomplete="off">
-          </label>
-          <button class="primary" type="submit">Send request</button>
-          <p class="form-msg" id="form-msg" aria-live="polite"></p>
-        </form>
-        <div class="card">
-          <h3>Pending requests</h3>
-          <table class="requests">
-            <thead><tr><th scope="col">Playlist</th><th scope="col">Requested by</th><th scope="col">Date</th><th scope="col">Status</th></tr></thead>
-            <tbody id="requests"></tbody>
-          </table>
-        </div>
+  <aside class="np pane" id="np" aria-label="Now playing">
+    <div class="np-top">
+      <h2 class="np-label">Now playing</h2>
+      <button class="icon-btn np-close" type="button" id="np-close" aria-label="Close Now playing"><span data-icon="down"></span></button>
+    </div>
+    <div class="video">
+      <div id="yt-player"></div>
+      <p class="video-empty">Pick a song and the video plays here</p>
+    </div>
+    <div class="np-info">
+      <div class="np-text">
+        <p class="np-title" id="np-title">Nothing playing</p>
+        <p class="np-channel" id="np-channel"></p>
       </div>
-    </section>
-  </main>
+      <button class="icon-btn like" type="button" id="np-like" aria-pressed="false" aria-label="Like this song" hidden><span data-icon="heart"></span></button>
+    </div>
+    <h2 class="np-label" id="queue-label">Next in queue</h2>
+    <ol class="queue" id="queue"></ol>
+  </aside>
 
-  <footer class="site-footer">
-    <p>© <span id="year"></span> TuneVault · Built by Jacob Mumford for WDD 131</p>
-    <p>Last modified: <span id="modified"></span></p>
-    <p>Demo songs are Creative Commons tracks. Credits are listed on each song.</p>
+  <footer class="bar" aria-label="Player">
+    <div class="bar-song">
+      <img class="thumb" id="bar-thumb" src="images/tunevault-icon.svg" alt="" width="48" height="48">
+      <button class="bar-text" type="button" id="bar-open" aria-label="Open Now playing">
+        <span class="bar-title" id="bar-title">Nothing playing</span>
+        <span class="bar-channel" id="bar-channel"></span>
+      </button>
+    </div>
+    <div class="bar-mid">
+      <div class="ctrl">
+        <button class="icon-btn toggle" type="button" id="btn-shuffle" aria-pressed="false" aria-label="Shuffle"><span data-icon="shuffle"></span></button>
+        <button class="icon-btn" type="button" id="btn-prev" aria-label="Previous"><span data-icon="prev"></span></button>
+        <button class="play-btn small" type="button" id="btn-play" aria-label="Play"><span data-icon="play"></span></button>
+        <button class="icon-btn" type="button" id="btn-next" aria-label="Next"><span data-icon="next"></span></button>
+        <button class="icon-btn toggle" type="button" id="btn-repeat" aria-pressed="false" aria-label="Repeat off"><span data-icon="repeat"></span></button>
+      </div>
+      <div class="prog">
+        <span class="mono" id="t-cur">0:00</span>
+        <input type="range" id="seek" min="0" max="0" step="1" value="0" aria-label="Seek">
+        <span class="mono" id="t-dur">0:00</span>
+      </div>
+    </div>
+    <div class="bar-right">
+      <button class="icon-btn" type="button" id="btn-queue" aria-label="Show the queue"><span data-icon="queue"></span></button>
+      <span class="vol-icon" data-icon="volume"></span>
+      <input type="range" id="volume" min="0" max="100" step="1" value="80" aria-label="Volume">
+    </div>
   </footer>
+
+  <nav class="tabs" aria-label="Main">
+    <a href="#/" data-nav="home"><span data-icon="home"></span>Home</a>
+    <a href="#/search" data-nav="search"><span data-icon="search"></span>Search</a>
+    <a href="#/import" data-nav="import"><span data-icon="import"></span>Import</a>
+    <a href="#/library" data-nav="library"><span data-icon="library"></span>Library</a>
+  </nav>
+
+  <div class="menu" id="menu" role="menu" hidden></div>
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
 </body>
 </html>
