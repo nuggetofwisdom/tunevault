@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1720 960" width="1720" height="960" role="img" aria-labelledby="t">
+  <title id="t">Wireframe: TuneVault prototype playlist view, desktop and phone</title>
+  <rect width="1720" height="960" fill="#FFFFFF"/>
+  <text x="40" y="40" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" fill="#333333">Playlist · index.html#/playlist/blonde</text>
+  <text x="40" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#666">Desktop (1200px)</text>
+  <rect x="40" y="80" width="1200" height="800" rx="0" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="2"/>
+  <rect x="48" y="88" width="240" height="696" rx="8" fill="#EDEDED" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="64" y="104" width="28" height="28" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="78" y="122" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="normal" text-anchor="middle" fill="#333333">logo</text>
+  <text x="102" y="125" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="start" fill="#333333">TuneVault</text>
+  <g transform="translate(68 164) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 3l9 7v11H3z"/></g>
+  <text x="96" y="177" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Home</text>
+  <g transform="translate(68 200) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></g>
+  <text x="96" y="213" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Search</text>
+  <g transform="translate(68 236) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v6H3v-6"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></g>
+  <text x="96" y="249" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Import</text>
+  <g transform="translate(68 272) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/></g>
+  <text x="96" y="285" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Server</text>
+  <text x="64" y="334" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#666">Your playlists</text>
+  <g transform="translate(256 322) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></g>
+  <rect x="64" y="352" width="40" height="40" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M64 352 L104 392 M104 352 L64 392" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="116" y="370" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Liked songs</text>
+  <text x="116" y="387" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">38 songs</text>
+  <rect x="64" y="404" width="40" height="40" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M64 404 L104 444 M104 404 L64 444" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="116" y="422" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Road trip</text>
+  <text x="116" y="439" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">24 songs</text>
+  <circle cx="270" cy="424" r="5" fill="#333333"/>
+  <rect x="64" y="456" width="40" height="40" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M64 456 L104 496 M104 456 L64 496" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="116" y="474" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Late night study</text>
+  <text x="116" y="491" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">17 songs</text>
+  <rect x="64" y="508" width="40" height="40" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M64 508 L104 548 M104 508 L64 548" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="116" y="526" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Blonde (copy)</text>
+  <text x="116" y="543" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">17 songs</text>
+  <text x="64" y="578" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">dot = the playlist the song</text>
+  <text x="64" y="594" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">playing came from</text>
+  <text x="64" y="764" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#666">© 2026 TuneVault · Updated Dec 5, 2026</text>
+  <rect x="912" y="88" width="320" height="696" rx="8" fill="#EDEDED" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="928" y="116" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#666">Now playing</text>
+  <rect x="928" y="128" width="288" height="200" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M928 128 L1216 328 M1216 128 L928 328" stroke="#BDBDBD" stroke-width="1.2"/>
+  <rect x="1013.6" y="214.0" width="116.8" height="28" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1"/>
+  <text x="1072.0" y="233.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#333333">YouTube player</text>
+  <text x="928" y="346" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">288 × 200 or larger, always visible</text>
+  <text x="928" y="380" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="start" fill="#333333">Nikes</text>
+  <text x="928" y="402" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <g transform="translate(1196 366) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <text x="928" y="444" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#666">Next in queue</text>
+  <rect x="928" y="460" width="32" height="32" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M928 460 L960 492 M960 460 L928 492" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="972" y="474" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#333333">Ivy</text>
+  <text x="972" y="490" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <rect x="928" y="508" width="32" height="32" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M928 508 L960 540 M960 508 L928 540" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="972" y="522" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#333333">Pink + White</text>
+  <text x="972" y="538" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <rect x="928" y="556" width="32" height="32" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M928 556 L960 588 M960 556 L928 588" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="972" y="570" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#333333">Be Yourself</text>
+  <text x="972" y="586" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <rect x="928" y="604" width="32" height="32" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M928 604 L960 636 M960 604 L928 636" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="972" y="618" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#333333">Solo</text>
+  <text x="972" y="634" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <text x="928" y="668" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">click a queued song to jump to it</text>
+  <rect x="48" y="792" width="1184" height="80" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1"/>
+  <rect x="64" y="808" width="48" height="48" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M64 808 L112 856 M112 808 L64 856" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="124" y="828" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#333333">Nikes</text>
+  <text x="124" y="846" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <g transform="translate(536 806) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h2a4 4 0 0 0 3.3-1.7l5.4-8.6A4 4 0 0 1 16 6h6"/><path d="M22 18h-6"/></g>
+  <g transform="translate(584 806) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 20 9 12l10-8z"/><path d="M5 19V5"/></g>
+  <g transform="translate(680 806) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 4 10 8-10 8z"/><path d="M19 5v14"/></g>
+  <g transform="translate(728 806) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></g>
+  <circle cx="640" cy="814" r="18" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(633 807) scale(0.5833333333333334)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v18l14-9z" fill="#333333"/></g>
+  <text x="380" y="854" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#333333">1:24</text>
+  <rect x="390" y="848" width="500" height="6" rx="3" fill="#EDEDED" stroke="#4A4A4A" stroke-width="1"/>
+  <rect x="390" y="848" width="190" height="6" rx="3" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1"/>
+  <text x="900" y="854" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#333333">5:15</text>
+  <g transform="translate(1064 824) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12H3"/><path d="M16 6H3"/><path d="M12 18H3"/><path d="M21 15V6"/></g>
+  <g transform="translate(1096 824) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M16 9a5 5 0 0 1 0 6"/></g>
+  <rect x="1124" y="829" width="88" height="6" rx="3" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1"/>
+  <text x="680" y="784" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">play button: the one accent color</text>
+  <rect x="296" y="88" width="608" height="696" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <rect x="320" y="112" width="176" height="176" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M320 112 L496 288 M496 112 L320 288" stroke="#BDBDBD" stroke-width="1.2"/>
+  <rect x="382.0" y="186.0" width="52.0" height="28" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1"/>
+  <text x="408.0" y="205.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#333333">cover</text>
+  <text x="520" y="208" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#666">Album · Frank Ocean</text>
+  <text x="520" y="250" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="bold" text-anchor="start" fill="#333333">Blonde</text>
+  <text x="520" y="280" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#666">17 songs · 1 hr</text>
+  <circle cx="344" cy="332" r="24" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(335 323) scale(0.75)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v18l14-9z" fill="#333333"/></g>
+  <g transform="translate(384 324) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h2a4 4 0 0 0 3.3-1.7l5.4-8.6A4 4 0 0 1 16 6h6"/><path d="M22 18h-6"/></g>
+  <rect x="420" y="316" width="128" height="32" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(432 324) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16V4h12"/></g>
+  <text x="456" y="337" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#333333">Save a copy</text>
+  <text x="564" y="337" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">own playlists show Rename and Delete here</text>
+  <circle cx="334" cy="392" r="4" fill="#333333"/>
+  <rect x="352" y="374" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M352 374 L388 410 M388 374 L352 410" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="400" y="390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#333333">Nikes</text>
+  <text x="400" y="408" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <g transform="translate(780 384) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <text x="836" y="397" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#333333">3:12</text>
+  <g transform="translate(852 384) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></g>
+  <path d="M320 416 H880" stroke="#EDEDED" stroke-width="1"/>
+  <text x="334" y="447" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#333333">2</text>
+  <rect x="352" y="424" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M352 424 L388 460 M388 424 L352 460" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="400" y="440" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Ivy</text>
+  <text x="400" y="458" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <g transform="translate(780 434) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <text x="836" y="447" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#333333">3:12</text>
+  <g transform="translate(852 434) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></g>
+  <path d="M320 466 H880" stroke="#EDEDED" stroke-width="1"/>
+  <text x="334" y="497" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#333333">3</text>
+  <rect x="352" y="474" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M352 474 L388 510 M388 474 L352 510" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="400" y="490" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Pink + White</text>
+  <text x="400" y="508" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <g transform="translate(780 484) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <text x="836" y="497" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#333333">3:12</text>
+  <g transform="translate(852 484) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></g>
+  <path d="M320 516 H880" stroke="#EDEDED" stroke-width="1"/>
+  <text x="334" y="547" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#333333">4</text>
+  <rect x="352" y="524" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M352 524 L388 560 M388 524 L352 560" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="400" y="540" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Be Yourself</text>
+  <text x="400" y="558" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <g transform="translate(780 534) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <text x="836" y="547" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#333333">3:12</text>
+  <g transform="translate(852 534) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></g>
+  <path d="M320 566 H880" stroke="#EDEDED" stroke-width="1"/>
+  <text x="334" y="597" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#333333">5</text>
+  <rect x="352" y="574" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M352 574 L388 610 M388 574 L352 610" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="400" y="590" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Solo</text>
+  <text x="400" y="608" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <g transform="translate(780 584) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <text x="836" y="597" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#333333">3:12</text>
+  <g transform="translate(852 584) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></g>
+  <path d="M320 616 H880" stroke="#EDEDED" stroke-width="1"/>
+  <text x="334" y="647" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#333333">6</text>
+  <rect x="352" y="624" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M352 624 L388 660 M388 624 L352 660" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="400" y="640" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Skyline To</text>
+  <text x="400" y="658" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <g transform="translate(780 634) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <text x="836" y="647" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#333333">3:12</text>
+  <g transform="translate(852 634) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></g>
+  <path d="M320 666 H880" stroke="#EDEDED" stroke-width="1"/>
+  <text x="334" y="697" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#333333">7</text>
+  <rect x="352" y="674" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M352 674 L388 710 M388 674 L352 710" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="400" y="690" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Self Control</text>
+  <text x="400" y="708" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <g transform="translate(780 684) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <text x="836" y="697" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#333333">3:12</text>
+  <g transform="translate(852 684) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></g>
+  <path d="M320 716 H880" stroke="#EDEDED" stroke-width="1"/>
+  <rect x="668" y="508" width="208" height="196" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="680" y="534" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#333333">Play next</text>
+  <text x="680" y="564" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#333333">Add to queue</text>
+  <path d="M668 580 H876" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="680" y="602" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Add to playlist</text>
+  <text x="680" y="628" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#333333">Road trip</text>
+  <text x="680" y="656" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#333333">Late night study</text>
+  <text x="680" y="684" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#333333">New playlist</text>
+  <text x="656" y="534" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#8A5A00">the ⋯ menu on every row</text>
+  <text x="320" y="740" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">own playlists: drag rows, or Move up / Move down / Remove in the menu</text>
+  <text x="1320" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#666">Phone (360px)</text>
+  <rect x="1320" y="80" width="360" height="800" rx="0" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="2"/>
+  <rect x="1320" y="80" width="360" height="48" rx="0" fill="#EDEDED" stroke="#4A4A4A" stroke-width="1"/>
+  <rect x="1336" y="92" width="24" height="24" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="1370" y="110" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="start" fill="#333333">TuneVault</text>
+  <rect x="1320" y="128" width="360" height="203" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M1320 128 L1680 331 M1680 128 L1320 331" stroke="#BDBDBD" stroke-width="1.2"/>
+  <rect x="1441.6" y="215.5" width="116.8" height="28" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1"/>
+  <text x="1500.0" y="234.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#333333">YouTube player</text>
+  <text x="1328" y="348" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">360 × 203: shown while a song is loaded</text>
+  <rect x="1320" y="760" width="360" height="64" rx="0" fill="#EDEDED" stroke="#4A4A4A" stroke-width="1"/>
+  <rect x="1320" y="760" width="150" height="3" rx="0" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="0"/>
+  <rect x="1336" y="772" width="40" height="40" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M1336 772 L1376 812 M1376 772 L1336 812" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="1388" y="790" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#333333">Nikes</text>
+  <text x="1388" y="807" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <circle cx="1620" cy="792" r="16" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(1614 786) scale(0.5)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v18l14-9z" fill="#333333"/></g>
+  <g transform="translate(1648 784) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 4 10 8-10 8z"/><path d="M19 5v14"/></g>
+  <rect x="1320" y="824" width="360" height="56" rx="0" fill="#EDEDED" stroke="#4A4A4A" stroke-width="1"/>
+  <g transform="translate(1357 834) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 3l9 7v11H3z"/></g>
+  <text x="1365" y="868" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333333">Home</text>
+  <g transform="translate(1447 834) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></g>
+  <text x="1455" y="868" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333333">Search</text>
+  <g transform="translate(1537 834) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v6H3v-6"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></g>
+  <text x="1545" y="868" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333333">Import</text>
+  <g transform="translate(1627 834) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/></g>
+  <text x="1635" y="868" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#333333">Library</text>
+  <text x="1328" y="752" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#8A5A00">tap the title: full-screen Now playing</text>
+  <rect x="1336" y="372" width="120" height="120" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M1336 372 L1456 492 M1456 372 L1336 492" stroke="#BDBDBD" stroke-width="1.2"/>
+  <rect x="1370.0" y="418.0" width="52.0" height="28" rx="4" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1"/>
+  <text x="1396.0" y="437.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#333333">cover</text>
+  <text x="1472" y="416" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Album · Frank Ocean</text>
+  <text x="1472" y="448" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" text-anchor="start" fill="#333333">Blonde</text>
+  <text x="1472" y="470" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">17 songs · 1 hr</text>
+  <circle cx="1360" cy="528" r="22" fill="#BDBDBD" stroke="#4A4A4A" stroke-width="1.5"/>
+  <g transform="translate(1352 520) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v18l14-9z" fill="#333333"/></g>
+  <g transform="translate(1400 520) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h2a4 4 0 0 0 3.3-1.7l5.4-8.6A4 4 0 0 1 16 6h6"/><path d="M22 18h-6"/></g>
+  <rect x="1436" y="512" width="128" height="32" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1.5"/>
+  <text x="1456" y="533" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#333333">Save a copy</text>
+  <rect x="1336" y="566" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M1336 566 L1372 602 M1372 566 L1336 602" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="1384" y="582" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#333333">Nikes</text>
+  <text x="1384" y="600" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <g transform="translate(1600 576) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <g transform="translate(1636 576) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></g>
+  <path d="M1336 608 H1664" stroke="#EDEDED" stroke-width="1"/>
+  <rect x="1336" y="616" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M1336 616 L1372 652 M1372 616 L1336 652" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="1384" y="632" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Ivy</text>
+  <text x="1384" y="650" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <g transform="translate(1600 626) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <g transform="translate(1636 626) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></g>
+  <path d="M1336 658 H1664" stroke="#EDEDED" stroke-width="1"/>
+  <rect x="1336" y="666" width="36" height="36" rx="4" fill="#F7F7F7" stroke="#4A4A4A" stroke-width="1.5"/>
+  <path d="M1336 666 L1372 702 M1372 666 L1336 702" stroke="#BDBDBD" stroke-width="1.2"/>
+  <text x="1384" y="682" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#333333">Pink + White</text>
+  <text x="1384" y="700" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#666">Frank Ocean</text>
+  <g transform="translate(1600 676) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+  <g transform="translate(1636 676) scale(0.6666666666666666)" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></g>
+  <path d="M1336 708 H1664" stroke="#EDEDED" stroke-width="1"/>
+</svg>
